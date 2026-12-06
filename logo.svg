@@ -1,18 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Pinterest Downloader logo">
 <title>Pinterest Downloader</title>
 <defs>
-<linearGradient id="lg-sh" x1="0" y1="0" x2="1" y2="1">
-<stop offset="0" stop-color="#d80021" stop-opacity="0.55"/>
-<stop offset="1" stop-color="#d80021" stop-opacity="0"/>
+<linearGradient id="tile" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#ff2e50"/>
+<stop offset="0.55" stop-color="#e60023"/>
+<stop offset="1" stop-color="#b3001b"/>
 </linearGradient>
+<linearGradient id="arrow" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#ffffff"/>
+<stop offset="1" stop-color="#ffd9de"/>
+</linearGradient>
+<filter id="ds" x="-30%" y="-30%" width="160%" height="160%">
+<feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#000000" flood-opacity="0.35"/>
+</filter>
 </defs>
-<rect width="256" height="256" fill="#e60023"/>
-<polygon points="128,155 157,118 256,217 256,256 229,256" fill="url(#lg-sh)"/>
-<g fill="#ffffff">
-<rect x="121" y="69" width="14" height="66"/>
+<rect x="10" y="14" width="236" height="236" rx="48" fill="#8f0016"/>
+<rect x="7" y="11" width="236" height="236" rx="48" fill="#a8001c"/>
+<rect x="4" y="8" width="236" height="236" rx="48" fill="#c00020"/>
+<g filter="url(#ds)">
+<rect x="4" y="4" width="236" height="236" rx="48" fill="url(#tile)"/>
+<ellipse cx="122" cy="52" rx="108" ry="52" fill="#ffffff" opacity="0.20"/>
+</g>
+<g fill="url(#arrow)">
+<rect x="121" y="69" width="14" height="66" rx="3"/>
 <polygon points="99,118 157,118 128,155"/>
-<rect x="69" y="156" width="14" height="31"/>
-<rect x="174" y="156" width="14" height="31"/>
-<rect x="69" y="176" width="119" height="11"/>
+<rect x="69" y="156" width="14" height="31" rx="3"/>
+<rect x="174" y="156" width="14" height="31" rx="3"/>
+<rect x="69" y="176" width="119" height="11" rx="3"/>
 </g>
 </svg>
