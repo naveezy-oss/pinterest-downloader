@@ -1,9 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Pinterest Downloader logo">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Pinterest Downloader logo">
 <title>Pinterest Downloader</title>
-<defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff4d6d"/><stop offset="0.55" stop-color="#e60023"/><stop offset="1" stop-color="#ad081b"/></linearGradient></defs>
-<rect width="64" height="64" rx="16" fill="url(#lg)"/>
-<circle cx="32" cy="25" r="12.5" fill="#ffffff"/>
-<circle cx="32" cy="25" r="5.5" fill="#e60023"/>
-<path d="M29 34 L24 54 L32 47 L40 54 L35 34" fill="#ffffff"/>
-<path d="M32 40 L32 50 M27.5 45.5 L32 50.5 L36.5 45.5" fill="none" stroke="#e60023" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<defs>
+<linearGradient id="lg-sh" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#d80021" stop-opacity="0.55"/>
+<stop offset="1" stop-color="#d80021" stop-opacity="0"/>
+</linearGradient>
+</defs>
+<rect width="256" height="256" fill="#e60023"/>
+<polygon points="128,155 157,118 256,217 256,256 229,256" fill="url(#lg-sh)"/>
+<g fill="#ffffff">
+<rect x="121" y="69" width="14" height="66"/>
+<polygon points="99,118 157,118 128,155"/>
+<rect x="69" y="156" width="14" height="31"/>
+<rect x="174" y="156" width="14" height="31"/>
+<rect x="69" y="176" width="119" height="11"/>
+</g>
 </svg>
